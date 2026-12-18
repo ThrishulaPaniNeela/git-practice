@@ -13,9 +13,4 @@ public class App
     public static void greet(){
         System.out.println("hello your majesty");
     }
-    public static void ask(){
-        System.out.print("how are you majesty");
-    }
-
-
 }
