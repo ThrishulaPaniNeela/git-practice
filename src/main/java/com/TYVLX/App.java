@@ -10,4 +10,9 @@ public class App
     {
         System.out.println( "Practicing mvn git and java" );
     }
+    public static void greet(){
+        System.out.println("hello your majesty");
+    }
+
+
 }
