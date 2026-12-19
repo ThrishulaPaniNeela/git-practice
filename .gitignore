@@ -1,0 +1,11 @@
+# Compiled class files
+*.class
+
+# Maven build directory
+target/
+
+# IDE / OS files
+.vscode/
+.idea/
+*.iml
+Thumbs.db
