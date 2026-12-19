@@ -17,6 +17,9 @@ public class App
     public static void sayBye(){
         System.out.print("miss you majesty");
     }
+    {
+        
+    }
 
 
 }
